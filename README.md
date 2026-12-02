@@ -4,10 +4,7 @@
   <em>FullStack Developer</em>
 </p>
 
-<p align="center">
-  <code>Kotlin</code> • <code>Java</code> • <code>Spring</code> • <code>Kafka</code> • <code>PostgreSQL</code><br/>
-  <code>Cloudflare</code> • <code>AWS</code> • <code>GCP</code> • <code>Distributed Systems</code>
-</p>
+
 
 
 ---
