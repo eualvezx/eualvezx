@@ -11,5 +11,5 @@
 ###  Projects
 
 - [**Work Up**](https://github.com/eualvezx):
-- - [**Pokefólio**](https://pokefolio-alpha-blond.vercel.app/):
+- [**Pokefólio**](https://pokefolio-alpha-blond.vercel.app/):
 - [**Glass Investment**](https://github.com/eualvezx):.
