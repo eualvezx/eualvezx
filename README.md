@@ -10,6 +10,6 @@
 ---
 ###  Projects
 
-- [**Work Up**]():
+- [**Work Up**](https://github.com/eualvezx):
 - - [**Pokefólio**](https://pokefolio-alpha-blond.vercel.app/):
-- [**Glass Investment**]():.
+- [**Glass Investment**](https://github.com/eualvezx):.
